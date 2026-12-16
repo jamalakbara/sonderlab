@@ -182,7 +182,7 @@
           "logo_max_width": 260,
           "logo-placement": "within-header",
           "search-enable": true,
-          "search-label-only": true,
+          "search-label-only": false,
           "label-enable": true,
           "icon-size": "16",
           "cart-style": "shopping-bag",
