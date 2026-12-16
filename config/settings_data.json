@@ -184,7 +184,7 @@
           "search-enable": true,
           "search-label-only": false,
           "label-enable": true,
-          "icon-size": "16",
+          "icon-size": "18",
           "cart-style": "shopping-bag",
           "cart-number": "quantity",
           "show_locale_selector": false,
