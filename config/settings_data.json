@@ -2285,6 +2285,7 @@
           },
           "left_slideshow_kHKJEA": {
             "type": "left_slideshow",
+            "disabled": true,
             "settings": {
               "image_desktop": "shopify://shop_images/Asset_14.png",
               "image_mobile": "shopify://shop_images/Asset_15.png",
@@ -2627,6 +2628,7 @@
         "blocks": {
           "left_slideshow_aY8fAV": {
             "type": "left_slideshow",
+            "disabled": true,
             "settings": {
               "image_desktop": "shopify://shop_images/WEB.png",
               "image_mobile": "shopify://shop_images/MOBILE_85bc1cd9-19c3-4bed-88d3-324773495669.png",
@@ -2649,6 +2651,7 @@
           },
           "49e46af2-705c-433b-91b9-fc1fe919a812": {
             "type": "left_slideshow",
+            "disabled": true,
             "settings": {
               "image_desktop": "shopify://shop_images/WEB_PEAU.png",
               "image_mobile": "shopify://shop_images/MOBILE_PEAU.png",
@@ -2671,6 +2674,7 @@
           },
           "be587ffc-eaac-410c-90ba-0ece971ef4a8": {
             "type": "left_slideshow",
+            "disabled": true,
             "settings": {
               "image_desktop": "shopify://shop_images/Asset_13.png",
               "image_mobile": "shopify://shop_images/Asset_12.png",
@@ -2778,6 +2782,7 @@
           },
           "1a62f8e9-77be-436c-aa5a-ec8e071fe473": {
             "type": "right_slideshow",
+            "disabled": true,
             "settings": {
               "image_desktop": "shopify://shop_images/HIGH_17_JAN_SENSES.png",
               "image_mobile": "shopify://shop_images/HIGH_17_JAN_SENSES.png",
@@ -3001,11 +3006,6 @@
       "image_image_tdEnM7"
     ],
     "blocks": {
-      "15796953133730294439": {
-        "type": "shopify://apps/growave-loyalty-wishlist-3/blocks/block.embed.socialshopwave-helper/b3d2efbe-110a-4e27-84a8-1f2ed63996a4",
-        "disabled": false,
-        "settings": {}
-      },
       "5149645339031002760": {
         "type": "shopify://apps/order-limits-minmaxify/blocks/app-embed-block/3acfba32-89f3-4377-ae20-cbb9abc48475",
         "disabled": false,
